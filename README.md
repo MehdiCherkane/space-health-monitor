@@ -2,6 +2,8 @@
 
 Astro Vital is an offline crew health monitoring prototype built for the 2026 NASA Space Apps Challenge. The demo combines a crew check-in with two mission replays and shows where each reading came from.
 
+![Astro Vital dashboard showing the synthetic crew replay at 09:01, with the sleep log and reaction-time readings](docs/screenshots/crew-replay.webp)
+
 ## Try the demo
 
 - **Crew sleep and vigilance** uses a bundled synthetic fixture with an optional reaction-time task. Start here for a demo that needs no data download.
